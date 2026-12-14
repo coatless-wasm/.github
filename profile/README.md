@@ -12,7 +12,7 @@ Each project is maintained in its own repository.
 | Project | Language | Purpose |
 |---------|----------|---------|
 | [webrarian](https://github.com/coatless-wasm/webrarian) | R | Builds a site from R scripts, data files and packages. Read the [documentation](https://coatless-wasm.github.io/webrarian/) or try the [live demo](https://coatless-wasm.github.io/webrarian/demo/). |
-| pyodidarian | Python | The Python counterpart of webrarian, with the same function names. Not public yet. |
+| [pyodidarian](https://github.com/coatless-wasm/pyodidarian) | Python | The Python counterpart of webrarian, with the same function names. Read the [documentation](https://coatless-wasm.github.io/pyodidarian/) or install it from [PyPI](https://pypi.org/project/pyodidarian/). |
 | exlibris | TypeScript | The workspace every site opens in the browser: an editor, a console, a files panel and a plot pane. webrarian and pyodidarian each carry a prebuilt copy. Not public yet. |
 
 ## Installation
