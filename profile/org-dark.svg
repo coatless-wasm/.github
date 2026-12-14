@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 432" role="img" aria-labelledby="t d">
+  <title id="t">Bundle an R or Python project into a static site that runs in the browser</title>
+  <desc id="d">You write a folder with R or Python files, data and a list of packages. webrarian builds the R folder and pyodidarian builds the Python one, each into _site/, one static folder with the page, the workspace and your files. Readers open it from any static host and get live R or Python in their browser, with an editor, a console, their files and plots, and nothing to install.</desc>
+  <style>.s{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}.card{fill:#23211D}.ink{fill:#E8E3D8}.muted{fill:#9A9382}.faint{fill:#7E7768}.code{fill:#2E2B25}.key{fill:#E3A08F}.str{fill:#8FBFA3}.com{fill:#9A9382}.accent{fill:#E0735D}.p3{fill:#F3ECDC}.p3ink{fill:#2A2620}.p3muted{fill:#6E6656}.folder{fill:#D9A441}.win{fill:#FFFFFF}.tool{fill:#E4DAC5}.addr{fill:#FFFFFF}.hdr{fill:#F5F5F5}.tabon{fill:#FFFFFF}.tabline{fill:#0066CC}.wink{fill:#111111}.wmut{fill:#666666}.wfolder{fill:#E8A87C}.bar{fill:#B84130}.dot{fill:#C8BA9C}.gpanel{fill:#EBEBEB}.tfn{fill:#116329}.topr{fill:#005CC5}.tstr{fill:#032F62}.py{fill:#7DB5DC}.pybar{fill:#1F77B4}.rtag{fill:#B84130}.pytag{fill:#2F6D9C}.tkw{fill:#CF222E}.folder-s{stroke:#D9A441;fill:none}.edge-s{stroke:#3A362F;fill:none}.rail-s{stroke:#5A544A;fill:none}.file-s{stroke:#9A9382;fill:none}.onaccent-s{stroke:#17150F;fill:none}.winedge-s{stroke:#CFC4AE;fill:none}.addredge-s{stroke:#D8CEB8;fill:none}.wline-s{stroke:#DDDDDD;fill:none}.btn-s{stroke:#DDDDDD;fill:none}.wfile-s{stroke:#666666;fill:none}.wglyph-s{stroke:#111111;fill:none}.ggrid-s{stroke:#FFFFFF;fill:none}.gtick-s{stroke:#333333;fill:none}.wrail-s{stroke:#B0B0B0;fill:none}</style>
+  <rect class="card" x="16" y="16" width="186" height="400" rx="14"/>
+  <rect class="edge-s" x="16.5" y="16.5" width="185" height="399" rx="14"/>
+  <text class="s ink" x="34" y="48" font-size="18" font-weight="700">You write</text>
+  <text class="s muted" x="34" y="68" font-size="12.5">files, data and packages</text>
+  <rect class="card" x="294" y="16" width="184" height="400" rx="14"/>
+  <rect class="edge-s" x="294.5" y="16.5" width="183" height="399" rx="14"/>
+  <text class="s ink" x="312" y="48" font-size="18" font-weight="700">bind() builds</text>
+  <text class="s muted" x="312" y="68" font-size="12.5">one static folder</text>
+  <rect class="p3" x="550" y="16" width="394" height="400" rx="14"/>
+  <text class="s p3ink" x="568" y="48" font-size="18" font-weight="700">Readers get</text>
+  <text class="s p3muted" x="568" y="68" font-size="12.5">live R or Python in their browser</text>
+  <path class="edge-s" d="M34,236 H184" stroke-width="1"/>
+  <path class="edge-s" d="M312,236 H460" stroke-width="1"/>
+
+  <!-- R -->
+  <rect class="rtag" x="164" y="92" width="20" height="17" rx="8.5"/>
+  <text class="s win" x="174" y="104.4" font-size="11" font-weight="700" text-anchor="middle">R</text>
+  <path class="folder" d="M34,106 v-9.5 h4.7 l1.7,1.9 h5.9 v7.6 z"/>
+  <text class="m ink" x="51.4" y="105" font-size="11">my-site/</text>
+  <path class="file-s" d="M49,127.5 v-10 h5 l3,3 v7 z M54,117.5 v3 h3" stroke-width="1"/>
+  <text class="m ink" x="65.3" y="126" font-size="11">_webrarian.yml</text>
+  <path class="file-s" d="M49,148.5 v-10 h5 l3,3 v7 z M54,138.5 v3 h3" stroke-width="1"/>
+  <text class="m ink" x="65.3" y="147" font-size="11">analysis.R</text>
+  <path class="folder" d="M48,169 v-9.5 h4.7 l1.7,1.9 h5.9 v7.6 z"/>
+  <text class="m ink" x="65.3" y="168" font-size="11">data/</text>
+  <path class="file-s" d="M63,190.5 v-10 h5 l3,3 v7 z M68,180.5 v3 h3" stroke-width="1"/>
+  <text class="m ink" x="79.3" y="189" font-size="11">sales.csv</text>
+  <path class="rail-s" d="M38.3,108 V164.3 M38.3,122.3 H45 M38.3,143.3 H45 M38.3,164.3 H45" stroke-width="1.1"/>
+  <path class="rail-s" d="M52.3,171 V185.3 M52.3,185.3 H59" stroke-width="1.1"/>
+  <path class="folder" d="M312,106 v-9.5 h4.7 l1.7,1.9 h5.9 v7.6 z"/>
+  <text class="m ink" x="329.4" y="105" font-size="11">_site/</text>
+  <path class="file-s" d="M327,125.5 v-10 h5 l3,3 v7 z M332,115.5 v3 h3" stroke-width="1"/>
+  <text class="m ink" x="343.4" y="124" font-size="11">index.html</text>
+  <path class="folder" d="M326,144 v-9.5 h4.7 l1.7,1.9 h5.9 v7.6 z"/>
+  <text class="m ink" x="343.4" y="143" font-size="11">webr/v0.6.0/</text>
+  <path class="folder" d="M326,163 v-9.5 h4.7 l1.7,1.9 h5.9 v7.6 z"/>
+  <text class="m ink" x="343.4" y="162" font-size="11">library/</text>
+  <path class="folder" d="M326,182 v-9.5 h4.7 l1.7,1.9 h5.9 v7.6 z"/>
+  <text class="m ink" x="343.4" y="181" font-size="11">vfs-files/</text>
+  <text class="m faint" x="326" y="197" font-size="11">…</text>
+  <path class="rail-s" d="M316.3,108 V196.3 M316.3,120.3 H323 M316.3,139.3 H323 M316.3,158.3 H323 M316.3,177.3 H323 M316.3,196.3 H323" stroke-width="1.1"/>
+  <circle class="accent" cx="248" cy="140" r="15"/>
+  <path class="onaccent-s" d="M242,140 h11 m-4.5,-5 l5,5 l-5,5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="m accent" x="248" y="172" font-size="11.5" font-weight="600" text-anchor="middle">webrarian</text>
+  <circle class="accent" cx="514" cy="140" r="15"/>
+  <path class="onaccent-s" d="M508,140 h11 m-4.5,-5 l5,5 l-5,5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="s accent" x="514" y="172" font-size="11.5" font-weight="600" text-anchor="middle">any host</text>
+  <rect class="win" x="566" y="84" width="362" height="140" rx="8"/>
+  <path class="tool" d="M566,92 a8,8 0 0 1 8,-8 H920 a8,8 0 0 1 8,8 V106 H566 Z"/>
+  <circle class="dot" cx="578" cy="95" r="3"/>
+  <circle class="dot" cx="587" cy="95" r="3"/>
+  <circle class="dot" cx="596" cy="95" r="3"/>
+  <rect class="addr" x="610" y="87.5" width="308" height="15" rx="7.5"/>
+  <rect class="addredge-s" x="610.5" y="88" width="307" height="14" rx="7"/>
+  <text class="s wmut" x="620" y="98" font-size="8.5">you.github.io/my-site/</text>
+  <rect class="hdr" x="566" y="106" width="362" height="15"/>
+  <rect class="tabon" x="566" y="106" width="52" height="15"/>
+  <rect class="tabline" x="566" y="119" width="52" height="2"/>
+  <text class="s wink" x="573" y="116.5" font-size="7.5">analysis.R</text>
+  <text class="s wmut" x="791" y="116.5" font-size="7">Output</text>
+  <text class="s wink" x="825" y="116.5" font-size="7">Plots</text>
+  <text class="s wmut" x="855" y="116.5" font-size="7">Help</text>
+  <rect class="tabline" x="818" y="119" width="31" height="2"/>
+  <rect class="hdr" x="566" y="121.5" width="15" height="46"/>
+  <path class="wline-s" d="M581,121 v46.5" stroke-width="1"/>
+  <text class="m wmut" x="577" y="132.5" font-size="7" text-anchor="end">1</text>
+  <text class="m" x="584" y="132.5" font-size="7.6" xml:space="preserve"><tspan class="tfn">library</tspan><tspan class="wink">(ggplot2)</tspan></text>
+  <text class="m wmut" x="577" y="143" font-size="7" text-anchor="end">2</text>
+  <text class="m" x="584" y="143" font-size="7.6" xml:space="preserve"><tspan class="wink">sales </tspan><tspan class="topr">&lt;-</tspan><tspan class="wink"> </tspan><tspan class="tfn">read.csv</tspan><tspan class="wink">(</tspan><tspan class="tstr">"data/sales.csv"</tspan><tspan class="wink">)</tspan></text>
+  <text class="m wmut" x="577" y="153.5" font-size="7" text-anchor="end">3</text>
+  <text class="m" x="584" y="153.5" font-size="7.6" xml:space="preserve"><tspan class="tfn">ggplot</tspan><tspan class="wink">(sales, </tspan><tspan class="tfn">aes</tspan><tspan class="wink">(revenue, region)) </tspan><tspan class="topr">+</tspan></text>
+  <text class="m wmut" x="577" y="164" font-size="7" text-anchor="end">4</text>
+  <text class="m" x="584" y="164" font-size="7.6" xml:space="preserve"><tspan class="wink">  </tspan><tspan class="tfn">geom_col</tspan><tspan class="wink">(</tspan><tspan class="tfn">fill =</tspan><tspan class="wink"> </tspan><tspan class="tstr">"#B84130"</tspan><tspan class="wink">)</tspan></text>
+  <rect class="hdr" x="566" y="168" width="217" height="13"/>
+  <text class="s wink" x="573" y="177.5" font-size="7.5" font-weight="700">Terminal</text>
+  <text class="m wmut" x="613" y="177.5" font-size="7.5">~/web_user</text>
+  <path class="wline-s" d="M566,121 H928 M783,106 V224 M566,168 H783 M566,181 H783" stroke-width="1"/>
+  <text class="m" x="573" y="191.5" font-size="7.6" xml:space="preserve"><tspan class="wink">+ </tspan><tspan class="wink">ggplot(sales, aes(revenue, region)) +</tspan></text>
+  <text class="m" x="573" y="201.1" font-size="7.6" xml:space="preserve"><tspan class="wink">+ </tspan><tspan class="wink">  geom_col(fill = "#B84130")</tspan></text>
+  <text class="m" x="573" y="210.7" font-size="7.6" xml:space="preserve"><tspan class="wink">&gt; </tspan></text>
+  <rect class="gpanel" x="817" y="129" width="103" height="74"/>
+  <path class="ggrid-s" d="M821.7,129 V203 M847.5,129 V203 M873.3,129 V203 M899.1,129 V203 M817,138.2 H920 M817,156.8 H920 M817,175.2 H920 M817,193.8 H920" stroke-width="0.8"/>
+  <rect class="bar" x="821.7" y="129.9" width="74.3" height="16.7"/>
+  <text class="s wmut" x="813" y="140.3" font-size="6" text-anchor="end">West</text>
+  <path class="gtick-s" d="M815,138.2 h2" stroke-width="0.5"/>
+  <rect class="bar" x="821.7" y="148.4" width="76.9" height="16.7"/>
+  <text class="s wmut" x="813" y="158.8" font-size="6" text-anchor="end">South</text>
+  <path class="gtick-s" d="M815,156.8 h2" stroke-width="0.5"/>
+  <rect class="bar" x="821.7" y="166.9" width="93.6" height="16.7"/>
+  <text class="s wmut" x="813" y="177.3" font-size="6" text-anchor="end">North</text>
+  <path class="gtick-s" d="M815,175.2 h2" stroke-width="0.5"/>
+  <rect class="bar" x="821.7" y="185.4" width="89.5" height="16.7"/>
+  <text class="s wmut" x="813" y="195.8" font-size="6" text-anchor="end">East</text>
+  <path class="gtick-s" d="M815,193.8 h2" stroke-width="0.5"/>
+  <text class="s wmut" x="821.7" y="211" font-size="5.6" text-anchor="middle">0</text>
+  <path class="gtick-s" d="M821.7,203 v2" stroke-width="0.5"/>
+  <text class="s wmut" x="847.5" y="211" font-size="5.6" text-anchor="middle">5000</text>
+  <path class="gtick-s" d="M847.5,203 v2" stroke-width="0.5"/>
+  <text class="s wmut" x="873.3" y="211" font-size="5.6" text-anchor="middle">10000</text>
+  <path class="gtick-s" d="M873.3,203 v2" stroke-width="0.5"/>
+  <text class="s wmut" x="899.1" y="211" font-size="5.6" text-anchor="middle">15000</text>
+  <path class="gtick-s" d="M899.1,203 v2" stroke-width="0.5"/>
+  <text class="s wink" x="868.5" y="218.5" font-size="6.5" text-anchor="middle">revenue</text>
+  <text class="s wink" x="0" y="0" font-size="6.5" text-anchor="middle" transform="translate(792,166) rotate(-90)">region</text>
+  <rect class="winedge-s" x="566.5" y="84.5" width="361" height="139" rx="7.5"/>
+
+  <!-- Python -->
+  <rect class="pytag" x="134" y="250" width="50" height="17" rx="8.5"/>
+  <text class="s win" x="159" y="262.4" font-size="11" font-weight="700" text-anchor="middle">Python</text>
+  <path class="folder" d="M34,264 v-9.5 h4.7 l1.7,1.9 h5.9 v7.6 z"/>
+  <text class="m ink" x="51.4" y="263" font-size="11">my-site/</text>
+  <path class="file-s" d="M49,285.5 v-10 h5 l3,3 v7 z M54,275.5 v3 h3" stroke-width="1"/>
+  <text class="m ink" x="65.3" y="284" font-size="11">_pyodidarian.yml</text>
+  <path class="file-s" d="M49,306.5 v-10 h5 l3,3 v7 z M54,296.5 v3 h3" stroke-width="1"/>
+  <text class="m ink" x="65.3" y="305" font-size="11">analysis.py</text>
+  <path class="folder" d="M48,327 v-9.5 h4.7 l1.7,1.9 h5.9 v7.6 z"/>
+  <text class="m ink" x="65.3" y="326" font-size="11">data/</text>
+  <path class="file-s" d="M63,348.5 v-10 h5 l3,3 v7 z M68,338.5 v3 h3" stroke-width="1"/>
+  <text class="m ink" x="79.3" y="347" font-size="11">sales.csv</text>
+  <path class="rail-s" d="M38.3,266 V322.3 M38.3,280.3 H45 M38.3,301.3 H45 M38.3,322.3 H45" stroke-width="1.1"/>
+  <path class="rail-s" d="M52.3,329 V343.3 M52.3,343.3 H59" stroke-width="1.1"/>
+  <path class="folder" d="M312,264 v-9.5 h4.7 l1.7,1.9 h5.9 v7.6 z"/>
+  <text class="m ink" x="329.4" y="263" font-size="11">_site/</text>
+  <path class="file-s" d="M327,283.5 v-10 h5 l3,3 v7 z M332,273.5 v3 h3" stroke-width="1"/>
+  <text class="m ink" x="343.4" y="282" font-size="11">index.html</text>
+  <path class="folder-s" d="M326,302 v-9.5 h4.7 l1.7,1.9 h5.9 v7.6 z" stroke-width="1" stroke-dasharray="2 1.4"/>
+  <text class="m faint" x="343.4" y="301" font-size="11">pyodide/</text>
+  <text class="s faint" x="403.2" y="301" font-size="9.5">optional</text>
+  <path class="folder" d="M326,321 v-9.5 h4.7 l1.7,1.9 h5.9 v7.6 z"/>
+  <text class="m ink" x="343.4" y="320" font-size="11">vfs-files/</text>
+  <text class="m faint" x="326" y="336" font-size="11">…</text>
+  <path class="rail-s" d="M316.3,266 V335.3 M316.3,278.3 H323 M316.3,297.3 H323 M316.3,316.3 H323 M316.3,335.3 H323" stroke-width="1.1"/>
+  <circle class="py" cx="248" cy="298" r="15"/>
+  <path class="onaccent-s" d="M242,298 h11 m-4.5,-5 l5,5 l-5,5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="m py" x="248" y="330" font-size="11.5" font-weight="600" text-anchor="middle">pyodidarian</text>
+  <circle class="py" cx="514" cy="298" r="15"/>
+  <path class="onaccent-s" d="M508,298 h11 m-4.5,-5 l5,5 l-5,5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="s py" x="514" y="330" font-size="11.5" font-weight="600" text-anchor="middle">any host</text>
+  <rect class="win" x="566" y="242" width="362" height="140" rx="8"/>
+  <path class="tool" d="M566,250 a8,8 0 0 1 8,-8 H920 a8,8 0 0 1 8,8 V264 H566 Z"/>
+  <circle class="dot" cx="578" cy="253" r="3"/>
+  <circle class="dot" cx="587" cy="253" r="3"/>
+  <circle class="dot" cx="596" cy="253" r="3"/>
+  <rect class="addr" x="610" y="245.5" width="308" height="15" rx="7.5"/>
+  <rect class="addredge-s" x="610.5" y="246" width="307" height="14" rx="7"/>
+  <text class="s wmut" x="620" y="256" font-size="8.5">you.github.io/my-site/</text>
+  <rect class="hdr" x="566" y="264" width="362" height="15"/>
+  <rect class="tabon" x="566" y="264" width="52" height="15"/>
+  <rect class="tabline" x="566" y="277" width="52" height="2"/>
+  <text class="s wink" x="573" y="274.5" font-size="7.5">analysis.py</text>
+  <text class="s wmut" x="791" y="274.5" font-size="7">Output</text>
+  <text class="s wink" x="825" y="274.5" font-size="7">Plots</text>
+  <text class="s wmut" x="855" y="274.5" font-size="7">Help</text>
+  <rect class="tabline" x="818" y="277" width="31" height="2"/>
+  <rect class="hdr" x="566" y="279.5" width="15" height="46"/>
+  <path class="wline-s" d="M581,279 v46.5" stroke-width="1"/>
+  <text class="m wmut" x="577" y="290.5" font-size="7" text-anchor="end">1</text>
+  <text class="m" x="584" y="290.5" font-size="7.6" xml:space="preserve"><tspan class="tkw">import </tspan><tspan class="wink">pandas </tspan><tspan class="tkw">as </tspan><tspan class="wink">pd</tspan></text>
+  <text class="m wmut" x="577" y="301" font-size="7" text-anchor="end">2</text>
+  <text class="m" x="584" y="301" font-size="7.6" xml:space="preserve"><tspan class="wink">sales = pd.</tspan><tspan class="tfn">read_csv</tspan><tspan class="wink">(</tspan><tspan class="tstr">"data/sales.csv"</tspan><tspan class="wink">)</tspan></text>
+  <text class="m wmut" x="577" y="311.5" font-size="7" text-anchor="end">3</text>
+  <text class="m" x="584" y="311.5" font-size="7.6" xml:space="preserve"><tspan class="wink">by_region = sales.</tspan><tspan class="tfn">groupby</tspan><tspan class="wink">(</tspan><tspan class="tstr">"region"</tspan><tspan class="wink">)</tspan></text>
+  <text class="m wmut" x="577" y="322" font-size="7" text-anchor="end">4</text>
+  <text class="m" x="584" y="322" font-size="7.6" xml:space="preserve"><tspan class="wink">by_region.revenue.</tspan><tspan class="tfn">sum</tspan><tspan class="wink">().plot.</tspan><tspan class="tfn">barh</tspan><tspan class="wink">()</tspan></text>
+  <rect class="hdr" x="566" y="326" width="217" height="13"/>
+  <text class="s wink" x="573" y="335.5" font-size="7.5" font-weight="700">Terminal</text>
+  <text class="m wmut" x="613" y="335.5" font-size="7.5">~/pyodide</text>
+  <path class="wline-s" d="M566,279 H928 M783,264 V382 M566,326 H783 M566,339 H783" stroke-width="1"/>
+  <text class="m" x="573" y="349.5" font-size="7.6" xml:space="preserve"><tspan class="wink">... </tspan><tspan class="wink">by_region = sales.groupby("region")</tspan></text>
+  <text class="m" x="573" y="359.1" font-size="7.6" xml:space="preserve"><tspan class="wink">... </tspan><tspan class="wink">by_region.revenue.sum().plot.barh()</tspan></text>
+  <text class="m" x="573" y="368.7" font-size="7.6" xml:space="preserve"><tspan class="wink">&gt;&gt;&gt; </tspan></text>
+  <rect class="pybar" x="817" y="291.6" width="77.9" height="9.2"/>
+  <text class="s wink" x="813" y="298.4" font-size="6" text-anchor="end">West</text>
+  <path class="gtick-s" d="M815,296.2 h2" stroke-width="0.5"/>
+  <rect class="pybar" x="817" y="310.1" width="80.6" height="9.2"/>
+  <text class="s wink" x="813" y="316.9" font-size="6" text-anchor="end">South</text>
+  <path class="gtick-s" d="M815,314.8 h2" stroke-width="0.5"/>
+  <rect class="pybar" x="817" y="328.6" width="98.1" height="9.2"/>
+  <text class="s wink" x="813" y="335.4" font-size="6" text-anchor="end">North</text>
+  <path class="gtick-s" d="M815,333.2 h2" stroke-width="0.5"/>
+  <rect class="pybar" x="817" y="347.1" width="93.8" height="9.2"/>
+  <text class="s wink" x="813" y="353.9" font-size="6" text-anchor="end">East</text>
+  <path class="gtick-s" d="M815,351.8 h2" stroke-width="0.5"/>
+  <rect class="gtick-s" x="817" y="287" width="103" height="74" stroke-width="0.6"/>
+  <text class="s wink" x="817" y="369" font-size="5.6" text-anchor="middle">0</text>
+  <path class="gtick-s" d="M817,361 v2" stroke-width="0.5"/>
+  <text class="s wink" x="844" y="369" font-size="5.6" text-anchor="middle">5000</text>
+  <path class="gtick-s" d="M844,361 v2" stroke-width="0.5"/>
+  <text class="s wink" x="871.1" y="369" font-size="5.6" text-anchor="middle">10000</text>
+  <path class="gtick-s" d="M871.1,361 v2" stroke-width="0.5"/>
+  <text class="s wink" x="898.1" y="369" font-size="5.6" text-anchor="middle">15000</text>
+  <path class="gtick-s" d="M898.1,361 v2" stroke-width="0.5"/>
+  <text class="s wink" x="0" y="0" font-size="6.5" text-anchor="middle" transform="translate(792,324) rotate(-90)">region</text>
+  <rect class="winedge-s" x="566.5" y="242.5" width="361" height="139" rx="7.5"/>
+  <text class="s p3ink" x="568" y="404" font-size="12.5">No server, and nothing to install.</text>
+</svg>

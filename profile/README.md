@@ -3,7 +3,7 @@
 Welcome to [@coatless](https://github.com/coatless) and contributors' projects for running R and Python in the browser.
 Each one turns a folder of scripts, data files and a list of packages into a static website where the code runs on the visitor's own computer, through [webR](https://docs.r-wasm.org/webr/latest/) or [Pyodide](https://pyodide.org). Nothing runs on a server, so any static host will do.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/coatless-wasm/webrarian/main/man/figures/hero-dark.svg"><img src="https://raw.githubusercontent.com/coatless-wasm/webrarian/main/man/figures/hero-light.svg" alt="You write a folder with R files, data and a list of packages. bind() builds it into _site/, one static folder with the page, the workspace, the webR engine, the packages and your files. Readers open it from any static host and get a live R workspace in their browser, with an editor, a console, your files and plots, and nothing to install." width="100%"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/coatless-wasm/.github/main/profile/org-dark.svg"><img src="https://raw.githubusercontent.com/coatless-wasm/.github/main/profile/org-light.svg" alt="You write a folder with R or Python files, data and a list of packages. webrarian builds the R folder and pyodidarian builds the Python one, each into _site/, one static folder with the page, the workspace and your files. Readers open it from any static host and get live R or Python in their browser, with an editor, a console, their files and plots, and nothing to install." width="100%"/></picture>
 
 ## Projects
 
