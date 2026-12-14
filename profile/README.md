@@ -34,13 +34,29 @@ bind("my-site")
 reading_room("my-site")
 ```
 
+pyodidarian installs from PyPI:
+
+```sh
+pip install pyodidarian
+```
+
+Its commands have the same names:
+
+```sh
+pyodidarian catalog my-site
+cd my-site
+pyodidarian acquire-package seaborn
+pyodidarian bind
+pyodidarian reading-room
+```
+
 ## Requirements
 
 We assume at least the following is available:
 
-- R (>= 4.4)
+- R (>= 4.4) for webrarian, or Python (>= 3.11) for pyodidarian
 - A current web browser, to open a site
-- Docker, only to compile local and GitHub packages (prebuilt packages need none)
+- Docker, only for webrarian to compile local and GitHub packages (prebuilt packages need none)
 - Additional dependencies specified in each repository
 
 ## Contact
@@ -53,7 +69,7 @@ For questions, suggestions, or issues:
 
 ## License
 
-webrarian is licensed under AGPL-3, and the sites it generates are yours to license as you choose (see [`LICENSE.note`](https://github.com/coatless-wasm/webrarian/blob/main/LICENSE.note)).
+webrarian and pyodidarian are licensed under AGPL-3, and the sites they generate are yours to license as you choose (see webrarian's [`LICENSE.note`](https://github.com/coatless-wasm/webrarian/blob/main/LICENSE.note) and pyodidarian's [`EXCEPTION.md`](https://github.com/coatless-wasm/pyodidarian/blob/main/EXCEPTION.md)).
 
 ## Acknowledgments
 
